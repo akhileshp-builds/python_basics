@@ -2,7 +2,7 @@
 
 A collection of foundational Python programs, practice exercises, and Jupyter notebooks covering core programming concepts, loops, and problem-solving.
 
-## 📂 Repository Contents
+## 📂 Repository Contents 
 
 * **`1_python_program_questions.py`** — Introductory Python practice problems and solutions.
 * **`2_python_program_questions.py`** — Additional beginner-to-intermediate Python coding exercises.
